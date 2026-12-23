@@ -2,7 +2,7 @@
 	"questionnaire": {
 		"name": "3. theBIKEnet Safety Perception - How safe you feel on the road",
 		"questionnaire_id": "theBIKEnet_safety_perception",
-		"questionnaire_version": "1.0.2",
+		"questionnaire_version": "1.0.3",
 		"project": "theBIKEnet",
 		"description": "This third questionnaire focuses on <b>how safe and comfortable you feel</b> when cycling or using micromobility in your city. It explores <b>traffic conditions, infrastructure quality, and environmental factors</b> that affect your everyday riding experience. Understanding these aspects helps us identify <b>priorities and improvements</b> to make urban mobility safer and more enjoyable for everyone.",
 		"image": "https://raw.githubusercontent.com/MovingProjects/thebikenet/main/questionnaires/surveys/assets/theBIKEnet_safety_perception.svg",
@@ -367,7 +367,7 @@
 			"#Average": "Media",
 			"#Good": "Buona",
 			"#Very good": "Molto buona",
-			"#During the past month, how often have you felt at risk of an accident while cycling or riding an e-scooter?": "Nell’ultimo mese, quanto spesso ti sei sentita/o a rischio di incidente mentre andavi in bicicletta o utilizzavi un monopattino elettrico?",
+			"#During the past month, how often have you felt at risk of an accident while cycling or riding an e-scooter?": "Nell’ultimo mese, quanto spesso ti sei sentita/o a rischio di collisione mentre andavi in bicicletta o utilizzavi un monopattino elettrico?",
 			"#Never": "Mai",
 			"#Rarely": "Raramente",
 			"#Sometimes": "A volte",
